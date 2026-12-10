@@ -1,0 +1,189 @@
+{
+  "steps": [
+    { "id": "track", "label": "Track", "does": "Runs your prompts on AI engines on a schedule and records mentions and citations" },
+    { "id": "prompts", "label": "Prompts", "does": "Helps you find which commercial prompts to track, from suggestions, volumes or real conversations" },
+    { "id": "benchmark", "label": "Benchmark", "does": "Shows which competitors are named instead of you and by how much" },
+    { "id": "gaps", "label": "Gaps", "does": "Points at the missing source, citation or content behind a lost answer" },
+    { "id": "onsite", "label": "On site", "does": "Audits, advises on or drafts changes to your own pages" },
+    { "id": "offsite", "label": "Off site", "does": "Supports work on pages you do not own: outreach, backlinks, communities, directories" },
+    { "id": "prove", "label": "Prove", "does": "Ties visibility to traffic or conversions through analytics data" }
+  ],
+  "tools": [
+    {
+      "id": "aiclicks", "name": "AIclicks", "url": "https://aiclicks.io/",
+      "best_for": "Tracking plus optimization in one product",
+      "covers": ["track", "prompts", "benchmark", "gaps", "onsite", "offsite", "prove"],
+      "billing": "monthly", "currency": "$", "price": 59, "free_plan": false,
+      "price_note": "3 day trial with a card",
+      "watch": "Starter tracks 3 engines and 30 prompts"
+    },
+    {
+      "id": "crowdreply", "name": "CrowdReply", "url": "https://crowdreply.io/",
+      "best_for": "Visibility tracking with social engagement and backlinks",
+      "covers": ["track", "prompts", "benchmark", "gaps", "offsite"],
+      "billing": "monthly", "currency": "$", "price": 99, "free_plan": false,
+      "price_note": "",
+      "watch": "No on site content tool is listed"
+    },
+    {
+      "id": "otterly", "name": "OtterlyAI", "url": "https://otterly.ai/",
+      "best_for": "Monitoring across platforms with brand reports",
+      "covers": ["track", "benchmark", "gaps", "onsite"],
+      "billing": "monthly", "currency": "$", "price": 29, "free_plan": false,
+      "price_note": "",
+      "watch": "Reporting is built around a fixed set of KPIs and it does not draft content"
+    },
+    {
+      "id": "cognizo", "name": "Cognizo", "url": "https://www.cognizo.ai/",
+      "best_for": "Organic AI visibility combined with ChatGPT Ads",
+      "covers": ["track", "prompts", "benchmark", "gaps", "onsite", "prove"],
+      "billing": "monthly", "currency": "$", "price": 149, "free_plan": false,
+      "price_note": "",
+      "watch": "No off site tooling is listed"
+    },
+    {
+      "id": "getcito", "name": "GetCito", "url": "https://getcito.com/",
+      "best_for": "Data sovereignty and open source control",
+      "covers": ["track", "prompts", "benchmark", "gaps", "prove"],
+      "billing": "monthly", "currency": "$", "price": 299, "free_plan": true,
+      "price_note": "free to self host, hosted Growth tier is 299",
+      "watch": "Self hosting means you run the infrastructure"
+    },
+    {
+      "id": "xlr8", "name": "XLR8 AI", "url": "https://tryxlr8.ai/",
+      "best_for": "Tracking with a dedicated GEO strategist doing the work",
+      "covers": ["track", "benchmark", "gaps", "onsite", "offsite"],
+      "billing": "quoted", "currency": "$", "price": null, "free_plan": false,
+      "price_note": "custom",
+      "watch": "Pricing is quote only"
+    },
+    {
+      "id": "respona", "name": "Respona", "url": "https://respona.com/",
+      "best_for": "Link building and digital PR",
+      "covers": ["offsite"],
+      "billing": "per_placement", "currency": "$", "price": 100, "free_plan": false,
+      "price_note": "per placement, up to 500 for the Elite tier",
+      "watch": "It does not track AI visibility at all"
+    },
+    {
+      "id": "humanize", "name": "Humanize AI", "url": "https://humanizeaitext.ai/",
+      "best_for": "Budget polish for AI written drafts",
+      "covers": ["onsite"],
+      "billing": "monthly", "currency": "$", "price": 14, "free_plan": false,
+      "price_note": "",
+      "watch": "Not a visibility tool, it only rewrites text"
+    },
+    {
+      "id": "gauge", "name": "Gauge", "url": "https://www.withgauge.com/",
+      "best_for": "Visibility insights with a built in marketing agent",
+      "covers": ["track", "prompts", "benchmark", "gaps", "onsite", "prove"],
+      "billing": "monthly", "currency": "$", "price": 99, "free_plan": false,
+      "price_note": "free trial first",
+      "watch": "No off site tooling is listed"
+    },
+    {
+      "id": "openlens", "name": "OpenLens", "url": "https://openlens.com/",
+      "best_for": "Agencies managing many client brands",
+      "covers": ["track", "gaps", "onsite", "prove"],
+      "billing": "monthly", "currency": "$", "price": 39.99, "free_plan": true,
+      "price_note": "free plan has 2 seats, 3 projects and 1000 credits",
+      "watch": "The free plan is capped at 3 projects"
+    },
+    {
+      "id": "seranking", "name": "SE Ranking", "url": "https://seranking.com/",
+      "best_for": "AI visibility next to classic SEO analytics",
+      "covers": ["track", "benchmark", "gaps", "onsite", "prove"],
+      "billing": "monthly", "currency": "$", "price": 129, "free_plan": false,
+      "price_note": "AI search add on from 89",
+      "watch": "AI search is sold as an add on"
+    },
+    {
+      "id": "aiso", "name": "Aiso", "url": "https://www.getaiso.com/",
+      "best_for": "Prompt research from real ChatGPT conversations",
+      "covers": ["track", "prompts", "benchmark", "gaps", "onsite", "offsite"],
+      "billing": "monthly", "currency": "$", "price": 19, "free_plan": false,
+      "price_note": "7 day trial",
+      "watch": "Covers only ChatGPT and Gemini"
+    },
+    {
+      "id": "peekaboo", "name": "AI Peekaboo", "url": "https://www.aipeekaboo.com/",
+      "best_for": "Agencies that want to pay for only the coverage they use",
+      "covers": ["track", "prove"],
+      "billing": "monthly", "currency": "$", "price": 30, "free_plan": false,
+      "price_note": "configurable, 14 day trial",
+      "watch": "No fixed low cost tier and white label reporting sits on agency pricing"
+    },
+    {
+      "id": "indexly", "name": "Indexly", "url": "https://indexly.ai/",
+      "best_for": "Tying AI visibility to site traffic",
+      "covers": ["track", "prompts", "benchmark", "gaps", "onsite", "prove"],
+      "billing": "monthly", "currency": "$", "price": 99, "free_plan": false,
+      "price_note": "",
+      "watch": "Reddit and LinkedIn authority is tracked, not worked on"
+    },
+    {
+      "id": "airops", "name": "AirOps", "url": "https://www.airops.com/",
+      "best_for": "Content creation at enterprise scale",
+      "covers": ["track", "benchmark", "gaps", "onsite"],
+      "billing": "quoted", "currency": "$", "price": null, "free_plan": true,
+      "price_note": "free plan with 100 prompts, paid tiers not priced in the listing",
+      "watch": "Paid pricing is not published in the listing"
+    },
+    {
+      "id": "rankscale", "name": "Rankscale AI", "url": "https://rankscale.ai/",
+      "best_for": "Affordable visibility tracking",
+      "covers": ["track", "benchmark", "gaps"],
+      "billing": "monthly", "currency": "€", "price": 20, "free_plan": false,
+      "price_note": "",
+      "watch": "Priced in euros and the feature list is short"
+    },
+    {
+      "id": "authoritas", "name": "Authoritas", "url": "https://www.authoritas.com/",
+      "best_for": "Multi market and multi language monitoring",
+      "covers": ["track", "benchmark", "gaps", "onsite"],
+      "billing": "monthly", "currency": "$", "price": 1499, "free_plan": false,
+      "price_note": "1 month free trial",
+      "watch": "The highest entry price in this set"
+    },
+    {
+      "id": "rankprompt", "name": "RankPrompt", "url": "https://rankprompt.com/",
+      "best_for": "Franchises and multi location brands",
+      "covers": ["track", "benchmark", "gaps", "onsite"],
+      "billing": "monthly", "currency": "$", "price": 49, "free_plan": false,
+      "price_note": "",
+      "watch": "Tracks four engines"
+    },
+    {
+      "id": "surfer", "name": "Surfer", "url": "https://surferseo.com/",
+      "best_for": "Content creation scored for AI citation patterns",
+      "covers": ["track", "benchmark", "gaps", "onsite"],
+      "billing": "monthly", "currency": "$", "price": 99, "free_plan": false,
+      "price_note": "",
+      "watch": "Tracking is a layer on top of a content editor"
+    },
+    {
+      "id": "goodie", "name": "Goodie", "url": "https://www.higoodie.com/",
+      "best_for": "Visibility and gap tracking with a full cycle workflow",
+      "covers": ["track", "gaps", "onsite", "offsite", "prove"],
+      "billing": "monthly", "currency": "$", "price": 295, "free_plan": false,
+      "price_note": "",
+      "watch": "Starts at 295 a month"
+    },
+    {
+      "id": "scrunch", "name": "Scrunch AI", "url": "https://scrunch.com/",
+      "best_for": "Competitive intelligence and crawler monitoring",
+      "covers": ["track", "prompts", "benchmark", "gaps"],
+      "billing": "monthly", "currency": "$", "price": 250, "free_plan": false,
+      "price_note": "500 for agencies",
+      "watch": "Brand plans start at 250 and agency plans at 500"
+    },
+    {
+      "id": "writesonic", "name": "Writesonic", "url": "https://writesonic.com/generative-engine-optimization-geo",
+      "best_for": "Optimization workflows inside a content suite",
+      "covers": ["track", "gaps", "onsite"],
+      "billing": "monthly", "currency": "$", "price": 39, "free_plan": false,
+      "price_note": "",
+      "watch": "Tracking sits inside a general content and SEO suite"
+    }
+  ]
+}
