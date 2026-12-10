@@ -225,7 +225,7 @@ All three exit with `2`. If `check` prints `error: README.md tables are stale, r
 ## Tests and layout
 
 ```bash
-node --test tests/
+node --test
 ```
 
 ```console

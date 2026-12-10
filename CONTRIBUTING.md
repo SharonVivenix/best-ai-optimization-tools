@@ -6,7 +6,7 @@ This repo is a dataset of AI visibility and optimization tools plus `loop.mjs`, 
 
 1. Edit [tools.json](tools.json). Each tool lists the loop steps it covers in `covers`.
 2. Run `node loop.mjs write` to regenerate both tables between the markers in the README.
-3. Run `node loop.mjs check` and `node --test tests/`.
+3. Run `node loop.mjs check` and `node --test`.
 4. Open a PR with a link to the vendor page that backs each change.
 
 ## What gets merged
@@ -29,5 +29,5 @@ This repo is a dataset of AI visibility and optimization tools plus `loop.mjs`, 
 node loop.mjs table        # preview both tables
 node loop.mjs write        # write them into README.md
 node loop.mjs cheapest     # cheapest stacks that cover every step
-node --test tests/
+node --test
 ```
