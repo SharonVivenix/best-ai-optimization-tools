@@ -300,3 +300,4 @@ MIT. See [LICENSE](LICENSE).
 - [best-llm-tracking-tools](https://github.com/SharonVivenix/best-llm-tracking-tools): LLM trackers read as instruments, with a sample size calculator.
 - [best-aeo-tracking-tools](https://github.com/SharonVivenix/best-aeo-tracking-tools): AEO trackers grouped by which point on the request path they watch.
 - [ai-visibility-toolkit](https://github.com/SharonVivenix/ai-visibility-toolkit): command line audits for AI crawlers, logs and fan out queries.
+- [best-tools-for-tracking-llm-visibility](https://github.com/SharonVivenix/best-tools-for-tracking-llm-visibility): LLM visibility tools filtered by four questions with a shell script.
